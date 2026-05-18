@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+
+  background-image: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb");
+
+  background-size: cover;
+  background-position: center;
+
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 350px;
+
+  background: rgba(255, 255, 255, 0.2);
+
+  backdrop-filter: blur(10px);
+
+  padding: 30px;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  color: white;
+
+  animation: fadeIn 1s ease;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.search-box {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+
+  padding: 10px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  outline: none;
+}
+
+button {
+  padding: 10px 15px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #0077ff;
+
+  color: white;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #005ad1;
+}
+
+#weather-result {
+  margin-top: 20px;
+
+  animation: fadeIn 1s ease;
+}
+
+.weather-icon {
+  font-size: 60px;
+
+  margin-bottom: 10px;
+}
+
+.dark-btn {
+  float: right;
+
+  background: black;
+}
+
+/* Loading Spinner */
+
+.loader {
+  border: 5px solid white;
+
+  border-top: 5px solid #0077ff;
+
+  border-radius: 50%;
+
+  width: 40px;
+
+  height: 40px;
+
+  margin: 20px auto;
+
+  animation: spin 1s linear infinite;
+
+  display: none;
+}
+
+/* Dark Mode */
+
+.dark-mode {
+  background-image: url("https://images.unsplash.com/photo-1519681393784-d120267933ba");
+}
+
+.dark-mode .container {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Animations */
+
+@keyframes spin {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
