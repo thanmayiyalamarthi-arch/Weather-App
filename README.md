@@ -1,0 +1,1 @@
+A modern responsive Weather App built using HTML, CSS, and JavaScript. It provides real-time weather updates using OpenWeather API with features like dark mode, animations, weather icons, loading spinner, and dynamic backgrounds.
